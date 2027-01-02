@@ -1,22 +1,22 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2027-01-01 14:12 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2027-01-02 12:39 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 77 | 176.7 | 11.4% | +16.1% |
-| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 77 | 178.9 | 11.5% | +15.9% |
-| 🥉 | SolarNet-Nubes | profe (reto 2) | 77 | 181.7 | 11.7% | +13.6% |
-| 4 | SolarNet-GRU | profe | 77 | 185.0 | 11.9% | +13.5% |
-| 5 | SolarNet-Ponderada | profe (reto 3) | 77 | 185.4 | 11.9% | +12.8% |
-| 6 | SolarNet-Transformer | profe (reto 4) | 77 | 189.4 | 12.2% | +9.1% |
-| 7 | Rowan-SolarHybrid | rowanvrock96 | 76 | 192.6 | 12.4% | +8.7% |
-| 8 | SolarNet-CNN | profe (reto 4) | 77 | 192.8 | 12.4% | +8.6% |
-| 9 | Persistencia × radiación | profe | 77 | 197.7 | 12.7% | +14.7% |
-| 10 | Persistencia 3 días | profe (reto 1) | 77 | 234.7 | 15.1% | +2.8% |
-| 11 | Persistencia | profe | 77 | 265.5 | 17.1% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 79 | 174.4 | 11.2% | +14.8% |
+| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 79 | 176.5 | 11.3% | +14.6% |
+| 🥉 | SolarNet-Nubes | profe (reto 2) | 79 | 179.2 | 11.5% | +12.3% |
+| 4 | SolarNet-GRU | profe | 79 | 182.5 | 11.7% | +12.1% |
+| 5 | SolarNet-Ponderada | profe (reto 3) | 79 | 183.2 | 11.8% | +11.2% |
+| 6 | SolarNet-Transformer | profe (reto 4) | 79 | 187.5 | 12.0% | +6.6% |
+| 7 | Rowan-SolarHybrid | rowanvrock96 | 78 | 190.1 | 12.2% | +7.1% |
+| 8 | SolarNet-CNN | profe (reto 4) | 79 | 190.6 | 12.2% | +6.4% |
+| 9 | Persistencia × radiación | profe | 79 | 195.0 | 12.5% | +14.4% |
+| 10 | Persistencia 3 días | profe (reto 1) | 79 | 230.7 | 14.8% | +2.6% |
+| 11 | Persistencia | profe | 79 | 261.0 | 16.8% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
